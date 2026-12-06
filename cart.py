@@ -19,3 +19,4 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+def free_shipping(total, limit):
